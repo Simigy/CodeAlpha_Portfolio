@@ -1,6 +1,6 @@
 /* ============================================================
    SHERIF IBRAHIM — PORTFOLIO STYLES
-   Style: Emerald + Dot Grid + Sora/Inter
+   Style: Burnt Orange + Dot Grid + Sora/Inter
    ============================================================ */
 
 
@@ -71,23 +71,23 @@ button {
 
 :root {
   /* Base colors — light mode */
-  --color-bg:          #ffffff;
-  --color-bg-alt:      #f9fafb;
-  --color-bg-card:     #ffffff;
+  --color-bg:          #FAF7F2;
+  --color-bg-alt:      #F1EAE0;
+  --color-bg-card:     #FFFDF9;
   --color-border:      #e5e7eb;
   --color-border-soft: #f3f4f6;
 
   /* Text */
-  --color-text:        #111827;
+  --color-text:        #1C1917;
   --color-text-muted:  #6b7280;
   --color-text-light:  #9ca3af;
 
-  /* Emerald accent */
-  --color-accent:       #10b981;
-  --color-accent-dark:  #059669;
-  --color-accent-light: #34d399;
-  --color-accent-soft:  #d1fae5;
-  --color-accent-glow:  rgba(16, 185, 129, 0.25);
+  /* Burnt-orange accent */
+  --color-accent:       #C2410C;
+  --color-accent-dark:  #9A3412;
+  --color-accent-light: #FB923C;
+  --color-accent-soft:  #FFEDD5;
+  --color-accent-glow:  rgba(194, 65, 12, 0.18);
 
   /* Tag */
   --color-tag-bg:   #f3f4f6;
@@ -101,7 +101,7 @@ button {
   --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.05), 0 1px 2px rgba(0, 0, 0, 0.04);
   --shadow-md: 0 8px 20px rgba(0, 0, 0, 0.06), 0 2px 6px rgba(0, 0, 0, 0.04);
   --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.08), 0 8px 16px rgba(0, 0, 0, 0.05);
-  --shadow-glow: 0 0 0 1px rgba(16, 185, 129, 0.1), 0 8px 24px rgba(16, 185, 129, 0.15);
+  --shadow-glow: 0 0 0 1px rgba(194, 65, 12, 0.1), 0 8px 24px rgba(194, 65, 12, 0.15);
 
   /* Layout */
   --container-max: 1140px;
@@ -122,32 +122,32 @@ button {
 }
 
 body[data-theme="dark"] {
-  --color-bg:          #0a0f0d;
-  --color-bg-alt:      #0e1412;
-  --color-bg-card:     #131b18;
-  --color-border:      #1f2a26;
-  --color-border-soft: #18211e;
+  --color-bg:          #1C1917;
+  --color-bg-alt:      #262220;
+  --color-bg-card:     #292524;
+  --color-border:      #44403C;
+  --color-border-soft: #292524;
 
-  --color-text:        #ecfdf5;
+  --color-text:        #FFF7ED;
   --color-text-muted:  #9ca3af;
   --color-text-light:  #6b7280;
 
-  --color-accent:       #10b981;
-  --color-accent-dark:  #34d399;
-  --color-accent-light: #6ee7b7;
-  --color-accent-soft:  rgba(16, 185, 129, 0.15);
-  --color-accent-glow:  rgba(16, 185, 129, 0.35);
+  --color-accent:       #EA580C;
+  --color-accent-dark:  #FB923C;
+  --color-accent-light: #FDBA74;
+  --color-accent-soft:  rgba(234, 88, 12, 0.15);
+  --color-accent-glow:  rgba(234, 88, 12, 0.35);
 
-  --color-tag-bg:   #1a2420;
-  --color-tag-text: #cbd5c8;
+  --color-tag-bg:   #292524;
+  --color-tag-text: #D6D3D1;
 
-  --dot-color: rgba(236, 253, 245, 0.06);
+  --dot-color: rgba(255, 247, 237, 0.06);
 
   --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.4);
   --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.4), 0 1px 2px rgba(0, 0, 0, 0.3);
   --shadow-md: 0 8px 20px rgba(0, 0, 0, 0.45), 0 2px 6px rgba(0, 0, 0, 0.3);
   --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.55), 0 8px 16px rgba(0, 0, 0, 0.4);
-  --shadow-glow: 0 0 0 1px rgba(16, 185, 129, 0.25), 0 8px 30px rgba(16, 185, 129, 0.25);
+  --shadow-glow: 0 0 0 1px rgba(234, 88, 12, 0.25), 0 8px 30px rgba(234, 88, 12, 0.25);
 }
 
 
@@ -203,7 +203,7 @@ h1, h2, h3, h4, h5, h6 {
   background-color: var(--color-accent-soft);
   border-radius: var(--radius-full);
   margin-bottom: 1rem;
-  border: 1px solid rgba(16, 185, 129, 0.2);
+  border: 1px solid rgba(194, 65, 12, 0.2);
 }
 
 body[data-theme="dark"] .section-tag {
@@ -471,7 +471,7 @@ body[data-theme="dark"] .icon-sun  { display: block; }
   z-index: 0;
 }
 
-/* Signature: soft emerald glow */
+/* Signature: soft burnt-orange glow */
 .hero::after {
   content: '';
   position: absolute;
@@ -871,13 +871,17 @@ body[data-theme="dark"] .case-study-impact strong {
 }
 
 .project-placeholder {
-  font-size: 3.5rem;
-  opacity: 0.85;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-accent-text);
+  opacity: 1;
   transition: transform 0.4s var(--ease-spring);
 }
 
 .project-card:hover .project-placeholder {
-  transform: scale(1.15) rotate(-5deg);
+  transform: scale(1.05);
 }
 
 .project-body {
@@ -1404,17 +1408,17 @@ body[data-theme="dark"] .case-study-impact strong {
    ============================================================ */
 
 /* 1. COLOR CONTRAST (WCAG AA) ---------------------------------
-   #10b981 on white is only 2.5:1. Keep it for decoration
-   (dots, borders, glows) and use darker emerald for text/buttons. */
+   #C2410C on paper is used for decoration (dots, borders, glows);
+   use the darker burnt orange for text/buttons, for WCAG AA contrast. */
 :root {
-  --color-accent-text: #047857;   /* 5.5:1 on white, 4.8:1 on soft green */
-  --color-accent-btn:  #047857;   /* white text on it = 5.5:1 */
+  --color-accent-text: #9A3412;   /* darker burnt orange, for text on paper */
+  --color-accent-btn:  #9A3412;   /* white text on it, for buttons */
   --color-on-accent:   #ffffff;
 }
 body[data-theme="dark"] {
-  --color-accent-text: #34d399;   /* 9:1 on dark cards */
-  --color-accent-btn:  #10b981;
-  --color-on-accent:   #022c22;   /* dark text on emerald = 6:1 (white was 2.5:1) */
+  --color-accent-text: #FB923C;   /* light orange, for text on dark cards */
+  --color-accent-btn:  #EA580C;
+  --color-on-accent:   #1C1917;   /* dark ink text on the orange button, for contrast */
 }
 
 .section-tag,
